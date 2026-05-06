@@ -1,0 +1,75 @@
+/* Variáveis globais: facilitam a manutenção das cores em um só lugar */
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #3498db;
+    --bg-color: #f4f7f6;
+    --white: #ffffff;
+}
+
+/* Reset básico: remove margens e paddings padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Garante que o padding não aumente o tamanho do elemento */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    /* Flexbox para centralizar a caixa de login no meio exato da tela */
+    display: flex; 
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center;     /* Centraliza verticalmente */
+    height: 100vh;           /* Altura total da janela do navegador */
+}
+
+.login-box {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 12px; /* Arredonda os cantos */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* Cria aquela sombra suave no fundo */
+    text-align: center;
+}
+
+.input-group {
+    text-align: left; /* Garante que o label (texto) fique alinhado à esquerda */
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none; /* Remove a borda padrão azul do navegador ao clicar */
+    transition: border-color 0.3s; /* Deixa a mudança de cor suave */
+}
+
+/* Efeito quando o usuário clica dentro do campo de texto */
+.input-group input:focus {
+    border-color: var(--accent-color);
+}
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer; /* Muda o ícone do mouse para a "mãozinha" */
+    transition: background 0.3s;
+}
+
+/* Efeito quando o mouse passa por cima do botão */
+.btn-login:hover {
+    background-color: #2980b9;
+}
+
+.login-footer {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column; /* Coloca os links um abaixo do outro no celular */
+    gap: 10px;
+}
